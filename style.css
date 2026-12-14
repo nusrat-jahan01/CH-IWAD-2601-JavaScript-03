@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+.area{
+    height: 100vh;
+    background-color: rgb(193, 201, 47);
+    display: flex;
+    justify-content: space-between;
+    overflow-x: hidden;
+
+}
+.area .menu_body{
+    width: 260px;
+    background-color: whitesmoke;
+    transform: translateX(100%);
+    transition: 0.6s cubic-bezier(.06,.44,.94,.52);
+    position: fixed;
+    top: 0;
+    right: 0;
+
+}
+.area .menu_body.active{
+  transform: translateX(0%);    
+}
+.nav{
+    padding-left: 50px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+}
+.nav-link {
+    display: block;
+    background-color: white;                          
+    color: #222222;
+    text-decoration: none;
+    padding: 8px 12px;                              
+    border-radius: 6px;                              
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);     
+    transition: 0.3s;
+}
+.nav-link:hover {
+    color: rgb(199, 20, 20);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+.top-navbar {
+    background-color: #081621 !important;
+    color: rgb(150, 122, 122) !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 12px 20px !important;
+    width: 100% !important;
+    position: relative;
+    z-index: 1500;
+}
+
+#hambargerbtn {
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+    font-size: 22px !important;
+    cursor: pointer;
+}
+
+
+.logo-box img {
+    height: 36px;
+    display: block;
+}
+
+.right-icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px;
+    font-size: 20px;
+    color: white !important;
+}
+
+.cart-icon {
+    position: relative;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: #ef4a23;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+.top-navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important; 
+    background-color: #081621 !important;
+    color: white !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 12px 20px !important;
+    z-index: 2500 !important;        
+}
+.area {
+    height: 100vh;
+    padding-top: 60px;            
+    background-color: rgba(49, 62, 67, 0.715);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
